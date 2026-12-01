@@ -5,6 +5,7 @@ import Quickshell.Io
 import qs.Common
 import qs.Widgets
 import qs.Modules.Plugins
+import qs.DCommon.Widgets
 
 PluginComponent {
     id: root
@@ -115,7 +116,7 @@ PluginComponent {
         Row {
             spacing: Theme.spacingS
 
-            DankIcon {
+            DIcon {
                 name: "speed"
                 size: root.iconSizeLarge
                 color: Theme.surfaceText
@@ -261,7 +262,7 @@ PluginComponent {
                                 height: 16
                                 anchors.verticalCenter: parent.verticalCenter
 
-                                DankIcon {
+                                DIcon {
                                     anchors.fill: parent
                                     visible: modelData.killable
                                     name: "close"

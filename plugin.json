@@ -3,6 +3,7 @@
   "name": "GPU Monitor (NVIDIA)",
   "description": "NVIDIA GPU load as an animated progress bar in the DankBar, with a popout listing per-process GPU use and a button that sends SIGTERM to a user process. Needs nvidia-smi.",
   "version": "1.5.1",
+  "requires_dms": ">=2.0.0",
   "author": "Rolle Laukkarinen",
   "icon": "speed",
   "type": "widget",
